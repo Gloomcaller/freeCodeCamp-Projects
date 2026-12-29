@@ -16,26 +16,15 @@ The primary objective of this repository is to:
 Each project in this repository corresponds to a certification or module from the freeCodeCamp curriculum.
 The projects are organized into folders based on the following categories:
 
-- **Responsive Web Design**: HTML and CSS for responsive layouts
-- **JavaScript Algorithms and Data Structures**: Problem-solving with JavaScript
-- **Front End Development Libraries**: *In progress*
-- **Python**: *In progress*
-- **Relational Databases**: *In progress*
-- **Backend Development and APIs**: *In progress*
-- **Certified Full Stack Developer Curriculum**: *Under construction by freeCodeCamp*
+- **Web Design**: HTML, CSS and JS for Responsive Web Design
+- **Programming Fundamentals**: Programming fundamentals in Python
+- **Data Structures and Algorithms**: Problem-solving with Python
+- **Relational Databases**: Fundamentals of Relational Databases, Bash, SQL and Git.
 
 Each folder contains:
 
 - **Source Code**: HTML, CSS, JavaScript, or other files that comprise the project.
 - **Additional Resources**: Images, links, instructions, and other materials.
-
-## Technologies Used
-
-The projects in this repository utilize a range of technologies, including but not limited to:
-
-- **Frontend**: HTML, CSS, JavaScript, React.
-- **Backend**: *In progress*
-- **Data Visualization**: *In progress*
 
 ## Downloading and Cloning
 
@@ -44,25 +33,25 @@ If any of the projects later on require more than this to set up, instructions w
 
 ## Notes
 
-- The projects are based on the assignments and certifications from the freeCodeCamp curriculum.
+- The projects are based on the assignments and certifications from the freeCodeCamp curriculum I have done.
 - While these solutions represent my personal approach and instructions from the freeCodeCamp guides, I encourage others to try solving the challenges themselves to develop their skills.
 
 ## Certifications
 
 Below are the certifications I have earned from freeCodeCamp:
 
-- [Responsive Web Design](https://www.freecodecamp.org/certification/gloomcaller/responsive-web-design-v9)
-- [JavaScript Algorithms and Data Structures] *(Currently, in progress)*
+Recently the fCC had a change in their curriculum and reorganised the certification courses, so I will add a section to *current* certificates once I have finished or renewed them.
 
 This Microsoft collaboration certification has its own dedicated repository:
 
 - [Foundational-CSharp](https://github.com/Gloomcaller/Foundational-CSharp)
 - [Foundational C# with Microsoft](https://www.freecodecamp.org/certification/gloomcaller/foundational-c-sharp-with-microsoft)
 
-These certifications have since been updated or replaced by the issuer with newer versions:
+These certifications have since been updated or replaced with newer versions:
 
-- [Legacy Responsive Web Design](https://www.freecodecamp.org/certification/gloomcaller/responsive-web-design)
-- [Legacy JavaScript Algorithms and Data Structures](https://www.freecodecamp.org/certification/gloomcaller/javascript-algorithms-and-data-structures-v8)
+- [Responsive Web Design V9](https://www.freecodecamp.org/certification/gloomcaller/responsive-web-design-v9)
+- [Responsive Web Design V8](https://www.freecodecamp.org/certification/gloomcaller/responsive-web-design)
+- [JavaScript Algorithms and Data Structures V8](https://www.freecodecamp.org/certification/gloomcaller/javascript-algorithms-and-data-structures-v8)
 
 More certifications will be added as I complete them.
 
